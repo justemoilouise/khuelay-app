@@ -1,0 +1,21 @@
+{
+  "name": "@khuelay/core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./catalogue": "./src/catalogue.ts"
+  },
+  "scripts": {
+    "check": "tsc -p tsconfig.json && tsc -p tsconfig.tools.json",
+    "test": "vitest run",
+    "catalogue": "node scripts/build-catalogue.ts",
+    "accuracy": "node scripts/accuracy.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

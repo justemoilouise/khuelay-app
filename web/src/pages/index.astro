@@ -1,0 +1,14 @@
+---
+import Matcher from "../components/Matcher.tsx";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Khuelay: find your foundation shade in other brands"
+  description="Tell us the foundation shades that suit you and see the closest shades in other brands."
+>
+  <h1>Khuelay</h1>
+  <p>Add the foundation shades you've worn, then choose a foundation to find your shade in it.</p>
+  <Matcher client:load />
+  <noscript><p>The shade matcher needs JavaScript to run.</p></noscript>
+</Layout>

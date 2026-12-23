@@ -1,0 +1,44 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main><slot /></main>
+    <footer>
+      Shade data: <a href="https://github.com/the-pudding/data">The Pudding</a> (<a href="/licences/the-pudding.txt">MIT licence</a>).
+      Not affiliated with any brand shown.
+    </footer>
+  </body>
+</html>
+
+<style>
+  main,
+  footer {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: var(--space-4) var(--space-3);
+  }
+
+  footer {
+    color: var(--colour-muted);
+  }
+
+  footer a {
+    color: inherit;
+  }
+</style>

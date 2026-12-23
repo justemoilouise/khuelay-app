@@ -1,4 +1,4 @@
-# Khuelay
+# khuelay-app
 
 Tell it the foundation shades that suit you, and it finds the closest shades in other brands.
 This is an early prototype.
